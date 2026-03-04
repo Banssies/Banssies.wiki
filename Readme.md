@@ -1,73 +1,76 @@
-<h1 align="center" style="color:#c288f1;">🌸 Aether — Gentle Guidance for Calm & Reflection</h1>
+<h1 align="center" style="color:#7d5ca6;">💻 Nahlla’s Nerdy Corner</h1>
 
-<p align="center" style="color:#7d5ca6; font-style:italic;">
-A soft, interactive platform providing gentle pushes toward grounding, emotional regulation, and reflection.
+<p align="center" style="color:#5e3d99; font-style:italic;">
+All about me, my coding passions, and why Aether exists.
 </p>
 
 ---
 
-## 🌷 Features & Zones
+<div style="border-top: 3px solid #d1b3ff; margin:2rem 0;"></div>
 
-<details>
-<summary style="background:#f3eaf9; padding:0.8rem 1rem; border-radius:12px; box-shadow:0 4px 12px rgba(46,43,47,0.1); cursor:pointer;">
-🌿 Grounding Techniques
-</summary>
-<p style="padding:0.5rem 1rem; color:#5e3d99;">
-Simple exercises to bring your attention to the present moment. Helps you reconnect with your body and the now.
+<h2 style="color:#7d5ca6;">🧑‍💻 Identity & Core Energy</h2>
+<p style="color:#5e3d99;">
+- <b>Name:</b> Nahlla Alias Banssies<br>
+- <b>Core Energy:</b> Curious, analytical, playful 🖖<br>
+- <b>Aesthetic:</b> Pastel nerd vibes — soft colors, clean layouts, functional design<br>
+- <b>Philosophy:</b> Code is logic made tangible; creativity is just structured fun
 </p>
-</details>
 
-<details>
-<summary style="background:#f8e7ff; padding:0.8rem 1rem; border-radius:12px; box-shadow:0 4px 12px rgba(46,43,47,0.1); cursor:pointer;">
-💜 Emotional Regulation
-</summary>
-<p style="padding:0.5rem 1rem; color:#7d5ca6;">
-Step-by-step methods to process and stabilize emotions. Calm guidance for overwhelming feelings.
+<div style="border-top: 3px solid #f4c7ff; margin:2rem 0;"></div>
+
+<h2 style="color:#7d5ca6;">💡 Why I Code</h2>
+<p style="color:#5e3d99;">
+Coding is my <b>playground for creativity and problem-solving</b>.<br>
+- Build & Experiment: creating small worlds, interfaces, interactive systems<br>
+- Problem Solving: debugging & optimizing feels like solving a puzzle<br>
+- Design + Function: code that works <b>and looks clean</b> is art<br>
+- Iterative Learning: every bug & tweak is a lesson
+
+<br><i>“Code is the ultimate sandbox — logic + imagination + control.” ⚡</i>
 </p>
-</details>
 
-<details>
-<summary style="background:#d1b3ff; padding:0.8rem 1rem; border-radius:12px; box-shadow:0 4px 12px rgba(46,43,47,0.1); cursor:pointer;">
-📝 Reflection Prompts
-</summary>
-<p style="padding:0.5rem 1rem; color:#5e3d99;">
-Thoughtful questions designed to help gain perspective and clarity. Explore your inner self gently.
+<div style="border-top: 3px solid #d1b3ff; margin:2rem 0;"></div>
+
+<h2 style="color:#7d5ca6;">🎮 Interests & Projects</h2>
+<p style="color:#5e3d99;">
+- Games & Mechanics: RPGs, strategy, and UI systems inspire me<br>
+- Coding Projects: Aether wiki, interactive cards, modular interfaces<br>
+- Design Patterns: Grids, components, responsive layouts<br>
+- Mindful Coding: intentional design, readability, and usability
 </p>
-</details>
 
-<details>
-<summary style="background:#f4c7ff; padding:0.8rem 1rem; border-radius:12px; box-shadow:0 4px 12px rgba(46,43,47,0.1); cursor:pointer;">
-🎴 Interactive Cards
-</summary>
-<p style="padding:0.5rem 1rem; color:#7d5ca6;">
-Modular cards with subtle pastel styling, hover-like lift effects, and gentle visual cues to guide attention.
+<div style="border-top: 3px solid #f4c7ff; margin:2rem 0;"></div>
+
+<h2 style="color:#7d5ca6;">🛠 Skills & Toolkit</h2>
+<p style="color:#5e3d99;"><br>
+- Markdown & Documentation: structured, readable wikis<br>
+- UX/UI: cards, modular blocks, hover effects, responsive layouts<br>
+- Creative Nerding: blending aesthetics, interactivity, and functionality
 </p>
-</details>
 
----
+<div style="border-top: 3px solid #d1b3ff; margin:2rem 0;"></div>
 
-## 🌫 Purpose & Philosophy
+<h2 style="color:#7d5ca6;">✨ Why I Built Aether</h2>
+<p style="color:#5e3d99;">
+Aether is my <b>nerdy, interactive digital playground</b> — where coding, design, and gentle guidance intersect.<br>
+- Soft & Nerdy Design: pastel cards, hover effects, modular layouts<br>
+- Purposeful Functionality: guiding users gently through exercises and reflection<br>
+- Interactive Learning: experiment with design patterns, responsive layouts, UX mechanics<br>
+- Aether = My Code Playground: creativity and logic meet
 
-Aether exists to support anyone who:  
+<br><i>“Aether isn’t just a project — it’s where my coding passion and playful creativity collide.” 🌸</i>
+</p>
 
-- Feels overwhelmed by emotions or information  
-- Needs a **gentle push** to start self-reflection  
-- Wants a calm, structured way to **practice mindfulness and personal growth**  
+<div style="border-top: 3px solid #f4c7ff; margin:2rem 0;"></div>
 
-> <span style="color:#c288f1; font-style:italic;">Calm does not mean empty. Soft does not mean weak.</span>  
+<h2 style="color:#7d5ca6;">📌 Philosophy</h2>
+<p style="color:#5e3d99;">
+## 📌 Philosophy
 
----
+I believe creativity and logic are best friends. Coding is more than making things work — it’s solving puzzles, shaping ideas, and building experiences that feel intentional, playful, and meaningful.  
 
-## 🧠 How It Works
+> Soft doesn’t mean small. Thoughtful doesn’t mean quiet. Every gentle push, every nerdy tweak can change a world — even a tiny digital one.
 
-1. **Navigate Zones:** Explore Grounding, Regulation, Reflection  
-2. **Engage with Cards:** Expand each block to see exercises or prompts  
-3. **Practice & Reflect:** Go at your own pace  
-4. **Experience Gentle Mastery:** Subtle interactions guide focus and attention  
-
----
-
-## 🚀 Getting Started
-
-```bash
-git clone https://github.com/your-username/aether.git
+<p align="center" style="color:#7d5ca6; margin-top:2rem;">
+Thanks for visiting my nerdy corner of code 🌟
+</p>
